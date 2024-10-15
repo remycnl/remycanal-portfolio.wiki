@@ -8,6 +8,7 @@ I'm a student at Epitech, currently on my way to becoming a software engineer. M
 - [Projects](#projects)
 - [Contact Me](#contact-me)
 
+
 ## About Me
 
 I'm Rémy Canal, a web developer based in Lyon, France. Currently studying at Epitech, I specialize in crafting responsive and full digital experiences. My focus lies on ensuring SEO optimization and prioritizing user satisfaction above all else.
@@ -24,6 +25,7 @@ I'm Rémy Canal, a web developer based in Lyon, France. Currently studying at Ep
 - A good listener
 
 “_Simplicity is the ultimate sophistication._” — *Leonardo da Vinci*
+
 
 ## Skills
 
@@ -50,6 +52,7 @@ I have honed my skills in a variety of technologies from front-end to back-end, 
 | C             | ★★★☆☆             |
 
 I’m always learning new tools and adapting to project-specific needs.
+
 
 ## Timeline
 
@@ -88,6 +91,7 @@ Below is a selection of the projects I have worked on:
 
 ### L'Appart Fitness Website
 - Built a website for a local fitness studio, focusing on user engagement and class booking features.
+
 
 ## Contact Me
 
