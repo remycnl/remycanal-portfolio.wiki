@@ -80,16 +80,16 @@ Below is a selection of the projects I have worked on:
 ### [Portfolio of Rémy Canal](https://www.remycanal.me)
 - Personal portfolio showcasing my skills and projects.
 
-### Sharewood Website
+### [Sharewood Website](https://sharewood.team/)
 - Developed the front-end for Sharewood, focusing on responsive design and user experience.
 
-### Éco-fidélité Website
+### [Éco-fidélité Website](https://eco-fidelite.com/)
 - Contributed to the development of a platform encouraging eco-friendly consumer behavior through loyalty programs.
 
-### Office des Lumières Website
+### [Office des Lumières Website](https://officedeslumieres.com/)
 - Assisted in building a website for a cultural institution in Lyon.
 
-### L'Appart Fitness Website
+### [L'Appart Fitness Website](https://www.lappartfitness.com/)
 - Built a website for a local fitness studio, focusing on user engagement and class booking features.
 
 
