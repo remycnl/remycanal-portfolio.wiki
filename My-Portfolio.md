@@ -91,7 +91,8 @@ Below is a selection of the projects I have worked on:
 
 ## Contact Me
 
-| ![Email](https://img.icons8.com/ios-filled/50/000000/email.png) | ![Phone](https://img.icons8.com/ios-filled/50/000000/phone.png) | ![Location](https://img.icons8.com/ios-filled/50/000000/marker.png) |
-| :-------------------------------------------------------------: | :--------------------------------------------------------------: | :------------------------------------------------------------------: |
-| [remy.canal@epitech.eu](mailto:remy.canal@epitech.eu)            | +33 (0)6 19 25 82 99                                              | Lyon, France                                                         |
+Feel free to get in touch!
 
+- **Email**: [remy.canal@epitech.eu](mailto:remy.canal@epitech.eu)
+- **Phone**: +33 (0)6 19 25 82 99
+- **Location**: Lyon, France
