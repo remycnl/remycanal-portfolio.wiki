@@ -97,6 +97,6 @@ Below is a selection of the projects I have worked on:
 
 Feel free to get in touch!
 
-- **Email**: [remy.canal@epitech.eu](mailto:remy.canal@epitech.eu)
+- **Email**: [hello@remycanal.me](mailto:hello@remycanal.me)
 - **Phone**: +33 (0)6 19 25 82 99
 - **Location**: Lyon, France
