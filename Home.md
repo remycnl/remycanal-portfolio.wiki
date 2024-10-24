@@ -36,18 +36,18 @@ I have honed my skills in a variety of technologies from front-end to back-end, 
 | HTML          | ★★★★☆             |
 | JavaScript    | ★★★★☆             |
 | CSS           | ★★★★☆             |
-| Tailwind      | ★★★★☆             |
-| Sass          | ★★★★☆             |
+| Tailwind      | ★★★★★             |
+| Sass          | ★★★☆☆             |
 | Nuxt          | ★★★★☆             |
 | Vue           | ★★★★☆             |
-| Next.js       | ★★★★☆             |
-| React         | ★★★★☆             |
+| Next.js       | ★★★☆☆             |
+| React         | ★★★☆☆             |
 | Laravel       | ★★★☆☆             |
 | WordPress     | ★★★☆☆             |
-| Strapi        | ★★★☆☆             |
-| PHP           | ★★★☆☆             |
+| Strapi        | ★★★★☆             |
+| PHP           | ★★☆☆☆             |
 | Python        | ★★★☆☆             |
-| GitHub        | ★★★★☆             |
+| GitHub        | ★★★☆☆             |
 | GSAP          | ★★★★☆             |
 | C             | ★★★☆☆             |
 
@@ -90,7 +90,7 @@ Below is a selection of the projects I have worked on:
 - Assisted in building a website for a cultural institution in Lyon.
 
 ### [L'Appart Fitness Website](https://www.lappartfitness.com/)
-- Built a website for a local fitness studio, focusing on user engagement and class booking features.
+- Participation in the full redesign of the website of L'appart Fitness, focusing on user engagement.
 
 
 ## Contact Me
